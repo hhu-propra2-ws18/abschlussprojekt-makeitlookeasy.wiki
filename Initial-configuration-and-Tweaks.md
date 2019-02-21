@@ -13,7 +13,7 @@ sudo rm -rf ./propay
 ### Importing the code-style settings in the intelliJ formatter:
 `File -> Settings -> Editor -> Code Style -> Java -> Import Scheme -> "three little dots" -> IntelliJ Idea code style XML -> Then use ./config/checkstyle/intellij-java-google-style.xml`
 
-.Force code formatting on every commit:
+### Force code formatting on every commit:
 `File -> Settings -> Version Control -> Commit Dialog -> Then check the following:`
 
   * Reformat code
