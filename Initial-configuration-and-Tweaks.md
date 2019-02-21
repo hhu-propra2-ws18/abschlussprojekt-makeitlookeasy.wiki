@@ -1,6 +1,5 @@
-.PreCleanup
-[source,bash]
-----
+### PreCleanup
+```bash
 Execute customtasks/dockerReset task
 From within projectroot do:
 sudo rm -rf ~/.gradle
@@ -9,9 +8,9 @@ sudo rm -rf ./build
 sudo rm -rf ./out
 sudo rm -rf ./jenkins_home
 sudo rm -rf ./propay
-----
+```
 
-.Importing the code-style settings in the intelliJ formatter:
+### Importing the code-style settings in the intelliJ formatter:
 `File -> Settings -> Editor -> Code Style -> Java -> Import Scheme -> "three little dots" -> IntelliJ Idea code style XML -> Then use ./config/checkstyle/intellij-java-google-style.xml`
 
 .Force code formatting on every commit:
@@ -24,12 +23,12 @@ sudo rm -rf ./propay
 
 (Rest can/should be unchecked)
 
+### Plugins
 The following plugins have proven to be quite useful (and should be used (!)). Once enabled they will fetch all commits from the branches,
 so you always realize once the branch you are currently working on has changed and can repull/merge quickly.
 (Dont remember which one ^^)
 
 (Settings -> Plugins -> Marketplace) 
-
 Git Extender 
 
 GitToolBox 
