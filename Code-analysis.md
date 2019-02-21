@@ -1,5 +1,5 @@
 ## sonarcloud
-The app is now available online on sonarcloud  at https://sonarcloud.io/organizations/ausleiherino24/.
+The app is available online on sonarcloud  at https://sonarcloud.io/organizations/ausleiherino24/.
 
 Running the gradle-task _sonarqube_ will trigger a new analysis run, but the analysis is also automatically triggered on every new commit by travisCI.
 
