@@ -4,5 +4,6 @@ All files containing sourcecode are formatted according to the Google Java Style
 
 HINT: Use CTRL+ALT+L (or Code -> reformat code) to manually trigger a code format of the currently opened file.
 
-To get visual feedback regarding styleguide violations on-the-fly check "Treat Checkstyle errors as warnings." and configure the checkstyle intellij plugin like so: +
-`File -> Settings -> Other Settings -> Checkstyle -> + -> Use local checkstyle-file and set a name` +
+To get visual feedback regarding styleguide violations on-the-fly check "Treat Checkstyle errors as warnings." and configure the checkstyle intellij plugin like so: 
+
+`File -> Settings -> Other Settings -> Checkstyle -> + -> Use local checkstyle-file and set a name` 
