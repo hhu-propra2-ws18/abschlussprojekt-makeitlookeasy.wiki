@@ -1,5 +1,5 @@
   * as user :
-    - username : user
+    - username : Hans
 	- password : password
   * as admin :
 	- username : admin
