@@ -1,3 +1,3 @@
 Does the same as travis, just more and better. 
 
-It can be reached on localhost:9000 (if enabled in ./config/gradle/docker-compose.gradle). Persistent local storage is located at ~/jenkins_home.
+If enabled in `./config/gradle/docker-compose.gradle`, it can be reached on localhost:9000 . Persistent local storage is located at ~/jenkins_home. Make sure to set the previously configured services back before doing your next commit.
