@@ -11,54 +11,27 @@ sudo rm -rf ./propay
 sudo usermod -aG docker $(whoami)
 ```
 
-### Importing the code-style settings in the intelliJ formatter:
-`File -> Settings -> Editor -> Code Style -> Java -> Import Scheme -> "three little dots" -> IntelliJ Idea code style XML -> Then use ./config/checkstyle/intellij-java-google-style.xml`
-
-### Force code formatting on every commit:
-`File -> Settings -> Version Control -> Commit Dialog -> Then check the following:`
-
-  * Reformat code
-  * Rearrange code
-  * Optimize imports
-  * Cleanup
-
-(Rest can/should be unchecked)
-
 ### Plugins
 The following plugins have proven to be quite useful (and should be used (!)). Once enabled they will fetch all commits from the branches,
 so you always realize once the branch you are currently working on has changed and can repull/merge quickly.
 (Dont remember which one ^^)
 
-(Settings -> Plugins -> Marketplace) 
-Git Extender 
+(Settings -> Plugins -> Marketplace)  
+Git Extender  
+GitToolBox  
+Git Integration  
+GitHub   
+GitLink  
+Asciidoc  
+Lombok  
+Rainbow Brackets  
+PMDplugin  
+FindBugs-IDEA (=Spotbugs)  
+SonarLint  
+Hibernate Support  
+Thymeleaf  
 
-GitToolBox 
-
-Git Integration 
-
-GitHub 
-
-GitLink 
-
-
-
-Asciidoc 
-
-Lombok 
-
-Rainbow Brackets 
-
-PMDplugin 
-
-FindBugs-IDEA (=Spotbugs) 
-
-SonarLint 
-
-Hibernate Support 
-
-Thymeleaf 
-
-all Spring related default addons
+All Spring related default addons
 
 
 Custom VM Options mit 2gb schreibe ich hier mal rein, einer von euch hatte gesagt es intellij laggt.
