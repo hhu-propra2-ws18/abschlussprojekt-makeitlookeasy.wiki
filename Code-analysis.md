@@ -9,7 +9,8 @@ The plugin _SonarLint_ marks sonarqubes findings locally in the IDE.
 To perform a local PMD run with the intellij PMD plugin do the following: 
 
 `Settings -> Other Settings -> PMD -> + and then select ./config/pmd/ruleset.xml.`  
-To run the analysis: Tools -> Run PMD -> custom rules -> ruleset.  
+  
+To run the analysis: `Tools -> Run PMD -> custom rules -> ruleset`.  
 
 ## General
 Spotbugs, Pitest ("tests the tests"), jacoco (coverage) and the build time is being run/calculated automatically along with the task _check_. Its output is visible via stdout on the console.
