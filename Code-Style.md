@@ -1,6 +1,6 @@
 All files containing sourcecode are formatted according to the Google Java Style Guide (https://google.github.io/styleguide/javaguide.html). Code formatting is enforced on every commit.
 
-HINT: Use CTRL+ALT+L (or Code -> reformat code) to manually trigger a code format of the currently opened file.
+HINT: Use `CTRL+ALT+L` or `Code -> reformat code`) to manually trigger a code format of the currently opened file.
 
 ### Visual feedback
 To get visual feedback regarding styleguide violations on-the-fly check "Treat Checkstyle errors as warnings." and configure the checkstyle intellij plugin like so: 
