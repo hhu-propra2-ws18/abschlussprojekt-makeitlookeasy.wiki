@@ -20,4 +20,7 @@ To get visual feedback regarding styleguide violations on-the-fly check "Treat C
 
 (Rest can/should be unchecked)
 
-NOTE: The file-scope, which was set in the code-analysis part, can and should also be applied to the code reformatting, to not trigger unnecessary files.
+### Reformat all relevant files
+`Mark the very top directoy of the project -> Code -> Reformat code -> Select the custom scope -> check 'optimize imports', 'rearrange entries', 'cleanup-code' -> click run`
+
+NOTE: The file-scope, which was set in the code-analysis part, can and should always be checked to not trigger unnecessary files.
