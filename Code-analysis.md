@@ -18,6 +18,8 @@ To run the analysis: `Tools -> Run PMD -> custom rules -> ruleset`.
 file[de.propra2.ausleiherino24]:src/main/resources/templates//*||file[de.propra2.ausleiherino24]:src/main/resources/templates/admin//*||file[de.propra2.ausleiherino24]:src/main/resources/templates/fragments//*||file[de.propra2.ausleiherino24]:src/main/resources/templates/shop//*||file[de.propra2.ausleiherino24]:src/main/resources/templates/user//*||file[de.propra2.ausleiherino24]:src/test/java//*||file[de.propra2.ausleiherino24]:src/main/java//*||file:docker-compose-dev.yml||file:ausleiherinoDockerfile||file:docker-compose.yml||file:documentation.md||file:.travis.yml
 ```
 
+Regarding spelling-mistakes maybe check in `Settings -> Editor -> Spelling` if you have a german and english dictionary installed.
+
 ## General
 Spotbugs, Pitest ("tests the tests"), jacoco (coverage) and the build time is being run/calculated automatically along with the task _check_. Its output is visible via stdout on the console.
 
