@@ -2,4 +2,4 @@ In the development setup permissions of the database persistence folder (pgsql-0
 
 Services that are desired to be started can be enabled/configured in `./config/gradle/docker-compose.gradle`. Just make sure to set it back to the previously set configuration before doing your next commit.
 
-Logs of all running services can be found at ./build/logs/
+Logs of all running services can be found at `./build/logs/`
