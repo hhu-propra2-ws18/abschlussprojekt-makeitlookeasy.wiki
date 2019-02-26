@@ -1,5 +1,5 @@
 ### PreCleanup
-```bash
+```
 Execute customtasks/dockerReset task
 From within projectroot do:
 sudo rm -rf ~/.gradle
