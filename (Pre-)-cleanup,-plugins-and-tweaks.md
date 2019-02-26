@@ -8,7 +8,6 @@ sudo rm -rf ./build
 sudo rm -rf ./out
 sudo rm -rf ./jenkins_home
 sudo rm -rf ./propay
-sudo usermod -aG docker $(whoami)
 ```
 
 ### Plugins
