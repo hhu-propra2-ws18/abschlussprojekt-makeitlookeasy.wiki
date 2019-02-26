@@ -12,5 +12,13 @@ To perform a local PMD run with the intellij PMD plugin do the following:
   
 To run the analysis: `Tools -> Run PMD -> custom rules -> ruleset`.  
 
+## Define file-scope to speed-up code analysis
+`Code -> Analysis -> Check 'Custom scope' -> Click 'three little dots' next to scope -> + -> local -> Set any name -> paste the below in pattern -> apply -> OK -> Use the default inspectio profile -> OK to start analysis`
+```
+file[de.propra2.ausleiherino24]:src/main/resources/templates//*||file[de.propra2.ausleiherino24]:src/main/resources/templates/admin//*||file[de.propra2.ausleiherino24]:src/main/resources/templates/fragments//*||file[de.propra2.ausleiherino24]:src/main/resources/templates/shop//*||file[de.propra2.ausleiherino24]:src/main/resources/templates/user//*||file[de.propra2.ausleiherino24]:src/test/java//*||file[de.propra2.ausleiherino24]:src/main/java//*||file:docker-compose-dev.yml||file:ausleiherinoDockerfile||file:docker-compose.yml||file:documentation.md||file:.travis.yml
+```
+
 ## General
 Spotbugs, Pitest ("tests the tests"), jacoco (coverage) and the build time is being run/calculated automatically along with the task _check_. Its output is visible via stdout on the console.
+
+
