@@ -19,3 +19,5 @@ To get visual feedback regarding styleguide violations on-the-fly check "Treat C
   * Cleanup
 
 (Rest can/should be unchecked)
+
+NOTE: The file-scope, which was set in the code-analysis part, can and should also be applied to the code reformatting, to not trigger unnecessary files.
