@@ -7,7 +7,7 @@ sudo rm -rf ./.gradle
 sudo rm -rf ./build
 sudo rm -rf ./out
 sudo rm -rf ./jenkins_home
-sudo rm -rf ./propay
+sudo rm -rf ./PPData
 sudo usermod -aG docker $(whoami)
 reboot the local machine
 ```
