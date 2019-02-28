@@ -1,1 +1,1 @@
-The task _javadocs_ generates its output to ./build/docs/javadoc/de. 
+The task _javadocs_ generates its output to ./build/docs/javadoc/
