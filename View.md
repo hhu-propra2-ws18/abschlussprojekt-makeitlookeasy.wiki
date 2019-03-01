@@ -49,3 +49,8 @@ This warning can be caused by several problems :
 There is a bug caused by the initializer which we just found out some minutes before the deadline.
 The calendar shows, that an article is booked, although you can book it.
 When you create your own article, go to another account and book it. And then go back to the first account and accept it, you can't book the article. And the calendar shows that the article is booked.
+
+# Chatboard
+You can access the chatboard with localhost:8080/chatBoard when you are logged in.
+Then you can chat with an other person by typing his username into the field. The chat doesn't safe
+the massages!
