@@ -1,9 +1,13 @@
+# Fist start
+
 At first call localhost:8080/ or localhost:8080/index to access the index.
 There you receive an overview over all active articles, which are offered at the moment. You are allowed to filter those items by categories or search via the search bar.
 
 Now Sign-Up or LogIn to go further. Our developer account is Hans (username: 'Hans', password: 'password').
 When logged in, you can access via the top right dropdown menu different user-related pages.
 ![](https://raw.githubusercontent.com/hhu-propra2/abschlussprojekt-makeitlookeasy/master/documentation/wiki.images/UserDropDown.png)
+
+# After login
 
 Clicking on "Bank Account" you get an overview over all transactions and are able to charge money to propay.
 Clicking on "Add Item" you can add a new item either for sale or for rental.
@@ -20,3 +24,19 @@ At "sold" you see all items you sold.
 
 In Case you are logged in as an admin (username: 'admin', password: 'password'), you also have the possibility to click on "conflicts".
 There you see all existing conflicts and you are able to decide whether the receiver or the owner should get the deposit.
+
+# Warning
+
+![](https://github.com/hhu-propra2/abschlussprojekt-makeitlookeasy/blob/master/documentation/wiki.images/warningBooking.png)
+
+This warning can be caused by several problems : 
+ * Not enough money
+ * Article is already rented
+ * End/start date is in the past
+ * End date is before start date
+ * You try to book your own article
+
+# Bugs caused by initializer 
+There is a bug caused by the initializer which we just found out some minutes before the deadline.
+The calendar shows, that an article is booked, although you can book it.
+When you create your own article, go to another account and book it. And then go back to the first account and accept it, you can't book the article. And the calendar shows that the article is booked.
