@@ -1,3 +1,6 @@
+# Accounts to use
+When you click on an article you can use the user who lend the article (left from book now button) with the password : password.
+
 # Fist start
 
 At first call localhost:8080/ or localhost:8080/index to access the index.
