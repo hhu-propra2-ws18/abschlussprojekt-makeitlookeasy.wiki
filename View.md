@@ -1,9 +1,5 @@
-# Accounts to use
-* login: admin
-* password: password
-
-* login: Hans
-* password: password
+# Login
+All necessary login-details can be found at Login/E-Mail.
 
 When you login with Hans or admin click on an article and you can use the user who lend the article (left from book now button) with the password : password.
 
@@ -44,6 +40,8 @@ This warning can be caused by several problems :
  * End/start date is in the past
  * End date is before start date
  * You try to book your own article
+
+NOTE: In order to change the booking date one must **FIRST** change the end-date before it is possible to change the start-date. Otherwise it is **not possible** to change the start date.
 
 # Bugs caused by initializer 
 There is a bug caused by the initializer which we just found out some minutes before the deadline.
