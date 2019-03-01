@@ -42,11 +42,12 @@ Custom VM Options mit 2gb schreibe ich hier mal rein, einer von euch hatte gesag
 -server
 -Xms2g
 -Xmx2g
+-XX:NewRatio=3
 -Xss16m
 -XX:+UseConcMarkSweepGC
 -XX:+CMSParallelRemarkEnabled
 -XX:ConcGCThreads=4
--XX:ReservedCodeCacheSize=256m
+-XX:ReservedCodeCacheSize=240m
 -XX:+AlwaysPreTouch
 -XX:+TieredCompilation
 -XX:+UseCompressedOops
@@ -54,6 +55,7 @@ Custom VM Options mit 2gb schreibe ich hier mal rein, einer von euch hatte gesag
 -Dsun.io.useCanonCaches=false
 -Djava.net.preferIPv4Stack=true
 -Djsse.enableSNIExtension=true
+-ea
 -Dide.no.platform.update=true
 ```
 
