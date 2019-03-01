@@ -1,6 +1,6 @@
 Welcome to the ausleiherino24's wiki!
 
-All logins and the global e-mailreceiver are located at Logins/E-Mail. 
+All logins and the global e-mailreceiver are located at Logins/E-Mail.   
 NOTE: Hans is our testuser, who is preconfigured with a lot of data (articles, bookings, etc.)
 
 To stay up to date with the latest ProPay release daily execute the task _dockerReset_
