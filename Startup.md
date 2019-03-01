@@ -1,3 +1,3 @@
-The application can be started in development-mode by bootRun, which automatically starts all necessary services without any further interaction. All dev-features and helper-functions are available while running in dev-mode.
+The application can be started in development-mode by _bootRun_, which automatically starts all necessary services without any further interaction. All dev-features and helper-functions are available while running in dev-mode.
 
-As demanded in the main-task the application can be started in production-mode by doing docker-compose up. Here the application functions detached from IDE or any helper functions.
+As demanded in the main-task, the application can be started in production-mode by doing docker-compose up. Here the application functions detached from IDE or any helper functions.
