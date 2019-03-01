@@ -1,0 +1,22 @@
+At first call localhost:8080/ or localhost:8080/index to access the index.
+There you receive an overview over all active articles, which are offered at the moment. You are allowed to filter those items by categories or search via the search bar.
+
+Now Sign-Up or LogIn to go further. Our developer account is Hans (username: 'Hans', password: 'password').
+When logged in, you can access via the top right dropdown menu different user-related pages.
+![](https://raw.githubusercontent.com/hhu-propra2/abschlussprojekt-makeitlookeasy/master/documentation/wiki.images/UserDropDown.png)
+
+Clicking on "Bank Account" you get an overview over all transactions and are able to charge money to propay.
+Clicking on "Add Item" you can add a new item either for sale or for rental.
+Clicking on "Profil" you can update your profile data.
+Clicking on "Log out" you can log out.
+Clicking on "Overview" you get to an overview over all your articles. 
+There you can update and delete those articles. The green or red circles show, whether you want to have an article for rent or if you need if on your own.
+![](https://raw.githubusercontent.com/hhu-propra2/abschlussprojekt-makeitlookeasy/master/documentation/wiki.images/myOverviewMenuBar.png)
+In the now appeared menu bar you can also switch to other overviews.
+At "borrowed" you see all items you have borrowed from other users.
+At "returned" you see all your items, that should have been returned recently. There you have to decide, to either open a conflict for an item or to accept the return.
+At "requests" you see all requests to items. You can either decline or accept those. Accepting is only possible, if the item is not already rented in the requested time.
+At "sold" you see all items you sold.
+
+In Case you are logged in as an admin (username: 'admin', password: 'password'), you also have the possibility to click on "conflicts".
+There you see all existing conflicts and you are able to decide whether the receiver or the owner should get the deposit.
