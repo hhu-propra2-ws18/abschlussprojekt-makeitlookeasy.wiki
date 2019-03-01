@@ -1,9 +1,9 @@
 # Accounts to use
-login: admin
-password: password
+* login: admin
+* password: password
 
-login: Hans
-password: password
+* login: Hans
+* password: password
 
 When you login with Hans or admin click on an article and you can use the user who lend the article (left from book now button) with the password : password.
 
